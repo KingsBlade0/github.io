@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio – Maschinenbau</title>
+<meta name="description" content="Persönliches Portfolio: Projekte aus Konstruktion, Regelungstechnik, Elektronik und Selbsthosting.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="bilder/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<script>(function(){var t=localStorage.getItem("theme");if(!t){t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.dataset.theme=t})();</script>
+</head>
+<body data-page="home">
+<div id="progress"></div>
+<nav class="top">
+  <a class="brand" href="index.html" id="brand">Portfolio</a>
+  <div class="links">
+    <a href="index.html#projekte">Projekte</a>
+    <a href="index.html#werdegang">Werdegang</a>
+    <a href="index.html#kenntnisse">Kenntnisse</a>
+    <a href="index.html#bewerbung">Bewerbung</a>
+    <a href="index.html#kontakt">Kontakt</a>
+    <button id="themeBtn" aria-label="Dark Mode umschalten" title="Hell/Dunkel">&#9788;</button>
+  </div>
+</nav>
+<noscript><p class="noscript">Diese Seite benötigt JavaScript, um die Inhalte anzuzeigen.</p></noscript>
+
+<header id="start" class="hero">
+  <div class="hero-text">
+    <p class="eyebrow" id="heroEyebrow"></p>
+    <h1>Hi, ich bin <span id="heroName"></span></h1>
+    <p class="lead" id="heroTagline"></p>
+    <p class="typed">Ich beschäftige mich mit <span id="typed"></span><span class="cursor">|</span></p>
+    <p>
+      <a class="button" href="#projekte">Projekte ansehen</a>
+      <a class="button ghost" href="#bewerbung">Unterlagen</a>
+    </p>
+  </div>
+  <div class="hero-photo"><img id="portrait" src="bilder/portrait.jpg" alt="Portrait" onerror="this.src='bilder/portrait.svg'"></div>
+</header>
+<main>
+  <section id="projekte" class="reveal">
+    <h2>Projekte</h2>
+    <div id="filters" class="filters"></div>
+    <div id="projectGrid" class="grid"></div>
+  </section>
+  <section id="werdegang" class="reveal">
+    <h2>Werdegang</h2>
+    <ol id="timeline" class="timeline"></ol>
+  </section>
+  <section id="kenntnisse" class="reveal">
+    <h2>Kenntnisse</h2>
+    <div id="skills" class="grid two"></div>
+  </section>
+  <section id="zertifikate" class="reveal">
+    <h2>Zertifikate &amp; Kurse</h2>
+    <ul id="certs" class="certs"></ul>
+  </section>
+  <section id="bewerbung" class="reveal">
+    <h2>Bewerbung</h2>
+    <div id="seeking" class="card seeking"></div>
+    <h3>Unterlagen zum Download</h3>
+    <ul id="docs" class="docs"></ul>
+  </section>
+  <section id="interessen" class="reveal">
+    <h2>Abseits vom Studium</h2>
+    <div id="hobbies" class="grid two"></div>
+  </section>
+  <section id="kontakt" class="reveal">
+    <h2>Kontakt</h2>
+    <p>Du erreichst mich am schnellsten per E-Mail.</p>
+    <p id="contactButtons"></p>
+  </section>
+</main>
+
+<footer>
+  <p id="footText"></p>
+</footer>
+<div id="lightbox" hidden>
+  <button class="lb-close" aria-label="Schließen">&times;</button>
+  <button class="lb-prev" aria-label="Zurück">&#8249;</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+  <button class="lb-next" aria-label="Weiter">&#8250;</button>
+</div>
+<button id="toTop" aria-label="Nach oben" hidden>&#8593;</button>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

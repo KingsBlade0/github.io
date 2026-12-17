@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projekt – Portfolio</title>
+<meta name="description" content="Persönliches Portfolio: Projekte aus Konstruktion, Regelungstechnik, Elektronik und Selbsthosting.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="bilder/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<script>(function(){var t=localStorage.getItem("theme");if(!t){t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.dataset.theme=t})();</script>
+</head>
+<body data-page="project">
+<div id="progress"></div>
+<nav class="top">
+  <a class="brand" href="index.html" id="brand">Portfolio</a>
+  <div class="links">
+    <a href="index.html#projekte">Projekte</a>
+    <a href="index.html#werdegang">Werdegang</a>
+    <a href="index.html#kenntnisse">Kenntnisse</a>
+    <a href="index.html#bewerbung">Bewerbung</a>
+    <a href="index.html#kontakt">Kontakt</a>
+    <button id="themeBtn" aria-label="Dark Mode umschalten" title="Hell/Dunkel">&#9788;</button>
+  </div>
+</nav>
+<noscript><p class="noscript">Diese Seite benötigt JavaScript, um die Inhalte anzuzeigen.</p></noscript>
+
+<main id="projectPage" class="reveal visible">
+  <p><a href="index.html#projekte">&larr; Alle Projekte</a></p>
+  <h1 id="pTitle"></h1>
+  <p class="lead" id="pShort"></p>
+  <div id="pFacts" class="facts"></div>
+  <div id="pTags" class="tags"></div>
+  <section><h2>Worum geht es?</h2><div id="pText"></div></section>
+  <section id="pResultSec"><h2>Ergebnisse</h2><ul id="pResults"></ul></section>
+  <section id="pGallerySec"><h2>Bilder</h2><div id="pGallery" class="gallery"></div></section>
+  <section id="pDocsSec"><h2>Dokumentation</h2><ul id="pDocs" class="docs"></ul><div id="pPdfView"></div></section>
+  <nav class="pager" id="pPager"></nav>
+</main>
+
+<footer>
+  <p id="footText"></p>
+</footer>
+<div id="lightbox" hidden>
+  <button class="lb-close" aria-label="Schließen">&times;</button>
+  <button class="lb-prev" aria-label="Zurück">&#8249;</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+  <button class="lb-next" aria-label="Weiter">&#8250;</button>
+</div>
+<button id="toTop" aria-label="Nach oben" hidden>&#8593;</button>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
