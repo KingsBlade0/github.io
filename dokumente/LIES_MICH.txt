@@ -1,0 +1,1 @@
+Lege hier deine PDFs ab: lebenslauf_de.pdf, cv_en.pdf, zeugnisse.pdf, noten.pdf (Namen siehe js/data.js).
