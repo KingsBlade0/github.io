@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="de" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Editor – Portfolio</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="editor" class="ed">
+<nav class="top"><a class="brand" href="index.html">&larr; Zur Seite</a><div class="links"><span id="saveState" class="badge">Entwurf gespeichert</span></div></nav>
+<main>
+  <h1>Seiten-Editor</h1>
+  <p class="intro">Hier bearbeitest du alle Inhalte ohne Code. Der Editor läuft nur in deinem Browser und speichert einen Entwurf lokal. Zum Veröffentlichen lädst du am Ende die Datei <code>data.js</code> herunter und ersetzt sie im Ordner <code>js/</code> deines Repos.</p>
+  <div class="tabs" id="tabs"></div>
+  <div id="panel"></div>
+  <section class="card" id="exportBox">
+    <h2>Veröffentlichen</h2>
+    <ol>
+      <li>Klicke auf <b>data.js herunterladen</b>.</li>
+      <li>Öffne im GitHub-Repo den Ordner <code>js</code>, dann <b>Add file &rarr; Upload files</b>, und ziehe die neue <code>data.js</code> hinein. Sie ersetzt die alte.</li>
+      <li>Neue Bilder und PDFs lädst du in den passenden Ordner (z. B. <code>projekte/&lt;ordnername&gt;/</code> oder <code>dokumente/</code>). Gib beim Hochladen auf GitHub den Ordnerpfad im Dateinamen an, dann legt GitHub ihn an.</li>
+      <li>Nach 1 bis 2 Minuten ist die Seite aktuell. Mit <b>Strg+F5</b> lädst du ohne Cache neu.</li>
+    </ol>
+    <p><button class="button" id="dl">data.js herunterladen</button><button class="button ghost" id="cp">Text kopieren</button><button class="button ghost" id="reset">Entwurf verwerfen</button></p>
+  </section>
+</main>
+<script src="js/data.js"></script>
+<script src="js/editor.js"></script>
+</body>
+</html>

@@ -1,122 +1,287 @@
-// =====================================================
-// HIER PFLEGST DU ALLE INHALTE. Du musst nur diese Datei
-// bearbeiten und Bilder/PDFs in die passenden Ordner legen.
-// =====================================================
+// Automatisch vom Editor erzeugt (17.12.2026, 20:43:56).
+// Du kannst diese Datei weiter im Editor bearbeiten (editor.html).
 
 const SITE = {
-  name: "Dein Name",
-  eyebrow: "Maschinenbau · RWTH Aachen",
-  tagline: "Maschinenbau-Student mit Spaß an Konstruktion, Regelungstechnik und Elektronik. Ich baue gern Dinge, die sich bewegen.",
-  typed: ["3D-Druck und Klipper", "FPV-Drohnen und Motorregelung", "Konstruktion mit Siemens NX", "Selbsthosting mit Docker", "Mathematik und Mechanik"],
-  email: ["deine.adresse", "example.com"],   // vor und nach dem @
-  github: "https://github.com/kingsblade0",
-  linkedin: "",                              // leer lassen = Button wird ausgeblendet
-  footer: "Persönliche Portfolio-Seite eines Studenten. Keine kommerziellen Inhalte."
+  "name": "Julian Haberecht",
+  "eyebrow": "Maschinenbau - RWTH Aachen",
+  "tagline": "Ich konstruiere, baue und tüftle gern: von 3D-gedruckten Teilen über FPV-Drohnen bis zum eigenen Server. Vieles davon entsteht aus Neugier und Spaß an der Sache.",
+  "typed": [
+    "eine Einhausung für meinen 3D-Drucker",
+    "eine möglichst leichte 3-Zoll-FPV-Drohne",
+    "mein selbst gehosteter Heimserver",
+    "die Frage, wie man Luft sauber filtert",
+    "die nächste Bastelidee"
+  ],
+  "github": "https://github.com/KingsBlade0",
+  "linkedin": "https://www.linkedin.com/in/julian-haberecht",
+  "footer": "Persönliche Portfolio-Seite. Keine kommerziellen Inhalte."
 };
 
-// ---------- Projekte ----------
-// Ordner: projekte/<slug>/ . Dort liegen cover.jpg, die Bilder und PDFs.
-// Bilder: Dateinamen hier eintragen. PDFs: Dateinamen unter docs eintragen.
-const PROJECTS = [
+const FOCUS = [
   {
-    slug: "klipper-drucker",
-    title: "3D-Drucker mit Klipper",
-    short: "Umbau eines 3D-Druckers auf Klipper mit Input Shaping und eigenen Halterungen.",
-    cat: "3D-Druck",
-    tags: ["Klipper", "Siemens NX", "Python"],
-    period: "2025 – heute",
-    role: "Einzelprojekt",
-    tools: "Siemens NX, Klipper, Raspberry Pi",
-    text: ["Beschreibe hier in 3 bis 5 Sätzen, was das Projekt ist und warum du es gemacht hast.", "Zweiter Absatz: Welche Probleme gab es, und wie hast du sie gelöst?"],
-    results: ["Ergebnis 1 mit Zahl, z. B. Druckzeit um 30 % verkürzt", "Ergebnis 2, z. B. Ringing sichtbar reduziert", "Ergebnis 3, z. B. 12 eigene Teile konstruiert und gedruckt"],
-    cover: "cover.svg",
-    images: [{file: "01.svg", caption: "Gesamtansicht"}, {file: "02.svg", caption: "CAD-Modell"}, {file: "03.svg", caption: "Detail Halterung"}],
-    docs: [{file: "dokumentation.pdf", title: "Dokumentation (PDF)"}]
+    "title": "Konstruktion",
+    "text": "Teile entwerfen, die sich gut fertigen und zusammenbauen lassen."
   },
   {
-    slug: "fpv-drohne",
-    title: "FPV-Drohne",
-    short: "Aufbau und Abstimmung einer FPV-Drohne: Elektronik, Motoren, Regelparameter.",
-    cat: "Elektronik",
-    tags: ["Elektronik", "Regelung", "Löten"],
-    period: "2025",
-    role: "Einzelprojekt",
-    tools: "Betaflight, Lötstation, CAD",
-    text: ["Kurzbeschreibung: Was wurde gebaut?", "Was hast du über Regelung (PID) und Motoren gelernt?"],
-    results: ["Ergebnis 1", "Ergebnis 2"],
-    cover: "cover.svg",
-    images: [{file: "01.svg", caption: "Fertiger Aufbau"}, {file: "02.svg", caption: "Elektronik"}],
-    docs: []
+    "title": "Produktentwicklung",
+    "text": "Von der Idee über Prototypen bis zur brauchbaren Lösung."
   },
   {
-    slug: "heimserver",
-    title: "Heimserver mit Docker",
-    short: "Selbst gehosteter Server mit Cloud, Fotos und Passwort-Manager, abgesichert per VPN und Reverse Proxy.",
-    cat: "IT",
-    tags: ["Linux", "Docker", "Netzwerk"],
-    period: "2024 – heute",
-    role: "Einzelprojekt",
-    tools: "Raspberry Pi, Docker, Reverse Proxy, WireGuard",
-    text: ["Welche Dienste laufen, und warum hast du sie selbst gehostet?", "Wie hast du Backups und Sicherheit gelöst?"],
-    results: ["X Dienste im Dauerbetrieb", "Automatische Backups"],
-    cover: "cover.svg",
-    images: [{file: "01.svg", caption: "Netzwerkplan"}],
-    docs: []
-  },
-  {
-    slug: "mechanik-projekt",
-    title: "Studienprojekt Mechanik",
-    short: "Berechnung und Auslegung eines Bauteils (Platzhalter, ersetze es durch ein Uni-Projekt).",
-    cat: "Studium",
-    tags: ["Mechanik", "Python", "FEM"],
-    period: "WS 2026/27",
-    role: "Teamprojekt",
-    tools: "Python, MATLAB, Siemens NX",
-    text: ["Aufgabenstellung und dein Beitrag.", "Methode: analytisch, numerisch, Simulation?"],
-    results: ["Ergebnis / Note / Erkenntnis"],
-    cover: "cover.svg",
-    images: [{file: "01.svg", caption: "Skizze"}],
-    docs: [{file: "bericht.pdf", title: "Projektbericht (PDF)"}]
+    "title": "Additive Fertigung",
+    "text": "3D-Druck als Werkzeug für Prototypen, Halterungen und Gehäuse."
   }
 ];
 
-// ---------- Werdegang ----------
-const TIMELINE = [
-  {time: "seit 10/2026", title: "B.Sc. Maschinenbau", where: "RWTH Aachen", text: "Schwerpunkte, Kurse, Note (optional)"},
-  {time: "20XX – 20XX", title: "Praktikum / Verein / Wettbewerb", where: "Organisation", text: "Deine Rolle und ein messbares Ergebnis"},
-  {time: "bis 2026", title: "Abitur", where: "Schule, Ort", text: ""}
+const PROJECTS = [
+  {
+    "slug": "wettbewerb-beispiel",
+    "type": "wettbewerb",
+    "title": "Wettbewerb: [Name ergänzen]",
+    "short": "[Ein Satz: Was war die Aufgabe, und wofür war die Lösung gedacht?]",
+    "status": "Beispiel, bitte ersetzen oder löschen",
+    "tags": [
+      "Teamarbeit",
+      "Konstruktion"
+    ],
+    "period": "[Jahr]",
+    "role": "[Deine Rolle, z. B. Konstruktion]",
+    "tools": "[Werkzeuge, z. B. Siemens NX, Python]",
+    "result": "[Platzierung / Ergebnis]",
+    "cover": "cover.svg",
+    "images": [
+      {
+        "file": "01.svg",
+        "caption": "Bild 1"
+      },
+      {
+        "file": "02.svg",
+        "caption": "Bild 2"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Ziel und Nutzen",
+        "text": [
+          "Welches Problem sollte gelöst werden, und für wen? Was war der praktische Nutzen?"
+        ]
+      },
+      {
+        "title": "Meine Aufgabe",
+        "list": [
+          "Konkreter Beitrag 1",
+          "Konkreter Beitrag 2"
+        ]
+      },
+      {
+        "title": "Ergebnis",
+        "list": [
+          "Platzierung oder messbares Ergebnis",
+          "Was ich daraus mitgenommen habe"
+        ]
+      }
+    ],
+    "docs": [
+      {
+        "file": "dokumentation.pdf",
+        "title": "Dokumentation (PDF)"
+      }
+    ]
+  },
+  {
+    "slug": "3d-drucker-einhausung",
+    "type": "projekt",
+    "title": "Einhausung für meinen 3D-Drucker",
+    "short": "Eine geschlossene Kammer aus zwei IKEA-LACK-Tischen mit gefilterter Abluft, die sich temperaturgesteuert einschaltet.",
+    "status": "In Arbeit",
+    "tags": [
+      "3D-Druck",
+      "Konstruktion",
+      "Smart Home"
+    ],
+    "period": "seit Herbst 2026",
+    "role": "Einzelprojekt",
+    "tools": "3D-Druck, Plexiglas, Noctua-Lüfter, Matter-Temperatursensor",
+    "cover": "cover.svg",
+    "images": [
+      {
+        "file": "01.svg",
+        "caption": "Konzept der Einhausung"
+      },
+      {
+        "file": "02.svg",
+        "caption": "Rahmen aus zwei LACK-Tischen"
+      },
+      {
+        "file": "03.svg",
+        "caption": "Filter und Lüfter"
+      },
+      {
+        "file": "04.svg",
+        "caption": "Platzhalter"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Die Idee",
+        "text": [
+          "Zwei IKEA-LACK-Tische werden übereinander gestellt, einer davon umgedreht. Die Rahmen verbinde ich mit 3D-gedruckten Teilen, die Wände bestehen aus Plexiglas. So entsteht ein günstiger, stabiler Kasten, in dem auch Elektronik und Filament Platz finden."
+        ]
+      },
+      {
+        "title": "Luft und Filter",
+        "text": [
+          "Die Abluft wird gefiltert und zurück in den Raum geleitet, statt sie nach draußen zu führen. Zwei große Noctua-Lüfter springen an, sobald ein Matter-Temperatursensor eine zu hohe Temperatur meldet. Für den Filter probiere ich eine günstige Variante mit Aktivkohle-Granulat aus."
+        ]
+      },
+      {
+        "title": "Was mich daran reizt",
+        "list": [
+          "Günstig bauen statt fertig kaufen",
+          "Ein Zusammenspiel aus Konstruktion, Luftführung und Elektronik",
+          "Vieles testen, messen und verbessern"
+        ]
+      },
+      {
+        "title": "Als Nächstes",
+        "list": [
+          "Aufbau fertigstellen und Luftführung testen",
+          "Temperaturverlauf mit und ohne Lüfter messen [ergänzen]"
+        ]
+      }
+    ],
+    "docs": []
+  },
+  {
+    "slug": "fpv-drohne-3zoll",
+    "type": "projekt",
+    "title": "Leichte 3-Zoll-FPV-Drohne",
+    "short": "Ein analoger 3-Zoll-Quadrocopter auf 4S, bei dem jedes Gramm zählt.",
+    "status": "Gebaut, wird weiter abgestimmt",
+    "tags": [
+      "FPV",
+      "Elektronik",
+      "Löten"
+    ],
+    "period": "2026",
+    "role": "Einzelprojekt",
+    "tools": "SpeedyBee F405 AIO, Betaflight, Lötstation",
+    "cover": "cover.svg",
+    "images": [
+      {
+        "file": "01.svg",
+        "caption": "Fertiger Aufbau"
+      },
+      {
+        "file": "02.svg",
+        "caption": "Platzhalter"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Die Idee",
+        "text": [
+          "Eine kleine, möglichst leichte Drohne, die sich gut für Flüge in der Umgebung eignet. Als Flugsteuerung dient ein SpeedyBee F405 AIO, betrieben mit einem 4S-Akku. Motoren: [Typ ergänzen, z. B. 1604]."
+        ]
+      },
+      {
+        "title": "Was ich dabei gelernt habe",
+        "list": [
+          "Wie Flugsteuerung, Regler, Motoren und Videosender elektrisch zusammenspielen",
+          "Spannungen aller Komponenten vor dem ersten Anschließen mit dem Multimeter prüfen",
+          "Gewicht sparen, ohne die Stabilität zu opfern",
+          "Den Regler (PID) in Betaflight so einzustellen, dass die Drohne gut fliegt"
+        ]
+      },
+      {
+        "title": "Als Nächstes",
+        "list": [
+          "Feintuning der Regelparameter",
+          "Gewicht und Flugzeit vergleichen [Messwerte ergänzen]"
+        ]
+      }
+    ],
+    "docs": []
+  },
+  {
+    "slug": "heimserver-nas",
+    "type": "projekt",
+    "title": "Heimserver und NAS",
+    "short": "Eigene Cloud-Dienste im Heimnetz, per VPN erreichbar.",
+    "status": "Läuft im Alltag",
+    "tags": [
+      "Linux",
+      "Docker",
+      "Netzwerk"
+    ],
+    "period": "seit 2024",
+    "role": "Einzelprojekt",
+    "tools": "OpenMediaVault, Docker, Raspberry Pi, WireGuard",
+    "cover": "cover.svg",
+    "images": [
+      {
+        "file": "01.svg",
+        "caption": "Platzhalter: Netzwerkskizze"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Die Idee",
+        "text": [
+          "Meine Daten und Dienste sollen bei mir zu Hause liegen und nicht bei großen Anbietern. Dafür betreibe ich ein NAS und einen Raspberry Pi mit Docker-Containern für Dateien, Fotos und einen Passwort-Manager."
+        ]
+      },
+      {
+        "title": "Sicherheit",
+        "list": [
+          "Zugriff von außen nur über ein WireGuard-VPN",
+          "Dienste in getrennten Containern",
+          "Regelmäßige Sicherungen [Details ergänzen]"
+        ]
+      },
+      {
+        "title": "Was ich dabei lerne",
+        "list": [
+          "Netzwerkgrundlagen und Router-Einstellungen",
+          "Container verwalten und aktualisieren",
+          "Abwägen zwischen Komfort und Sicherheit"
+        ]
+      }
+    ],
+    "docs": []
+  }
 ];
 
-// ---------- Kenntnisse ----------
-const SKILLS = [
-  {group: "Konstruktion", items: ["Siemens NX", "Fusion 360"]},
-  {group: "Programmieren", items: ["Python", "MATLAB / Simulink", "Git"]},
-  {group: "Technik", items: ["Linux", "Docker", "3D-Druck", "Elektronik"]},
-  {group: "Sprachen", items: ["Deutsch (Muttersprache)", "Englisch (Niveau eintragen)"]}
+const AWARDS = [
+  {
+    "title": "[Mathematikpreis / Auszeichnung ergänzen]",
+    "issuer": "[Schule / Organisation]",
+    "year": "[Jahr]",
+    "text": "[Ein Satz: wofür gab es die Auszeichnung?]",
+    "file": ""
+  },
+  {
+    "title": "Englischtest [TOEFL / IELTS / Uni-Test]",
+    "issuer": "[Anbieter]",
+    "year": "[Jahr]",
+    "text": "Ergebnis: [ergänzen]",
+    "file": "dokumente/englisch.pdf"
+  },
+  {
+    "title": "CAD-Zertifikat [z. B. CSWA]",
+    "issuer": "[Anbieter]",
+    "year": "[Jahr]",
+    "text": "",
+    "file": "dokumente/cad.pdf"
+  }
 ];
 
-// ---------- Zertifikate ----------
-const CERTS = [
-  {title: "MATLAB Onramp", issuer: "MathWorks", year: "2026", file: ""},
-  {title: "Simulink Onramp", issuer: "MathWorks", year: "2026", file: ""}
-];
-
-// ---------- Bewerbung ----------
-const SEEKING = {
-  title: "Ich suche",
-  lines: ["Pflichtpraktikum im Maschinenbau, Zeitraum: von – bis", "Auslandssemester, Zeitraum: von – bis"]
-};
-// PDFs in den Ordner dokumente/ legen. Fehlt eine Datei, wird sie als "folgt" angezeigt.
-const DOCS = [
-  {title: "Lebenslauf (Deutsch)", file: "dokumente/lebenslauf_de.pdf"},
-  {title: "CV (English)", file: "dokumente/cv_en.pdf"},
-  {title: "Zeugnisse und Zertifikate", file: "dokumente/zeugnisse.pdf"},
-  {title: "Notenübersicht", file: "dokumente/noten.pdf"}
-];
-
-// ---------- Hobbys ----------
 const HOBBIES = [
-  {title: "Tennis und Darts", text: "Kurzer Satz mit Detail, z. B. seit wann oder Verein."},
-  {title: "Wandern und Ski", text: "Kurzer Satz."},
-  {title: "FPV und Elektronik", text: "Kurzer Satz."}
+  {
+    "title": "Tennis und Darts",
+    "text": "Ausgleich zum Studium."
+  },
+  {
+    "title": "Wandern und Skifahren",
+    "text": "Gern in den Bergen unterwegs."
+  }
 ];

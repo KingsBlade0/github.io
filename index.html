@@ -1,81 +1,64 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="de" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Portfolio – Maschinenbau</title>
-<meta name="description" content="Persönliches Portfolio: Projekte aus Konstruktion, Regelungstechnik, Elektronik und Selbsthosting.">
+<title>Portfolio</title>
+<meta name="description" content="Portfolio von Julian Haberecht: Projekte und Wettbewerbe aus Konstruktion, Elektronik und Selbsthosting.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" href="bilder/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/style.css">
-<script>(function(){var t=localStorage.getItem("theme");if(!t){t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.dataset.theme=t})();</script>
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 <body data-page="home">
 <div id="progress"></div>
 <nav class="top">
   <a class="brand" href="index.html" id="brand">Portfolio</a>
   <div class="links">
+    <a href="index.html#wettbewerbe">Wettbewerbe</a>
     <a href="index.html#projekte">Projekte</a>
-    <a href="index.html#werdegang">Werdegang</a>
-    <a href="index.html#kenntnisse">Kenntnisse</a>
-    <a href="index.html#bewerbung">Bewerbung</a>
-    <a href="index.html#kontakt">Kontakt</a>
-    <button id="themeBtn" aria-label="Dark Mode umschalten" title="Hell/Dunkel">&#9788;</button>
+    <a href="index.html#auszeichnungen" id="navCert">Auszeichnungen</a>
+    <button id="themeBtn" aria-label="Hell/Dunkel umschalten" title="Hell/Dunkel"></button>
   </div>
 </nav>
-<noscript><p class="noscript">Diese Seite benötigt JavaScript, um die Inhalte anzuzeigen.</p></noscript>
+<noscript><p class="noscript">Diese Seite benötigt JavaScript, um ihre Inhalte anzuzeigen.</p></noscript>
 
 <header id="start" class="hero">
   <div class="hero-text">
     <p class="eyebrow" id="heroEyebrow"></p>
-    <h1>Hi, ich bin <span id="heroName"></span></h1>
+    <h1 id="heroName"></h1>
     <p class="lead" id="heroTagline"></p>
-    <p class="typed">Ich beschäftige mich mit <span id="typed"></span><span class="cursor">|</span></p>
-    <p>
-      <a class="button" href="#projekte">Projekte ansehen</a>
-      <a class="button ghost" href="#bewerbung">Unterlagen</a>
-    </p>
+    <p class="typed">Gerade beschäftigt mich: <span id="typed"></span><span class="cursor">|</span></p>
+    <p><a class="button" href="#projekte">Projekte ansehen</a><a class="button ghost" href="#auszeichnungen">Auszeichnungen</a></p>
   </div>
-  <div class="hero-photo"><img id="portrait" src="bilder/portrait.jpg" alt="Portrait" onerror="this.src='bilder/portrait.svg'"></div>
+  <div class="hero-photo"><img id="portrait" src="bilder/portrait.jpg" alt="Portrait" onerror="this.onerror=null;this.src='bilder/portrait.svg'"></div>
 </header>
 <main>
+  <section id="wettbewerbe" class="reveal">
+    <h2>Wettbewerbe</h2>
+    <p class="intro" id="compIntro"></p>
+    <div id="compGrid" class="grid"></div>
+  </section>
   <section id="projekte" class="reveal">
-    <h2>Projekte</h2>
-    <div id="filters" class="filters"></div>
+    <h2>Eigene Projekte</h2>
+    <p class="intro" id="projIntro"></p>
     <div id="projectGrid" class="grid"></div>
   </section>
-  <section id="werdegang" class="reveal">
-    <h2>Werdegang</h2>
-    <ol id="timeline" class="timeline"></ol>
+  <section id="schwerpunkte" class="reveal">
+    <h2>Woran ich gern arbeite</h2>
+    <div id="focus" class="grid small"></div>
   </section>
-  <section id="kenntnisse" class="reveal">
-    <h2>Kenntnisse</h2>
-    <div id="skills" class="grid two"></div>
+  <section id="auszeichnungen" class="reveal">
+    <h2>Auszeichnungen &amp; Nachweise</h2>
+    <ul id="certs" class="list"></ul>
   </section>
-  <section id="zertifikate" class="reveal">
-    <h2>Zertifikate &amp; Kurse</h2>
-    <ul id="certs" class="certs"></ul>
-  </section>
-  <section id="bewerbung" class="reveal">
-    <h2>Bewerbung</h2>
-    <div id="seeking" class="card seeking"></div>
-    <h3>Unterlagen zum Download</h3>
-    <ul id="docs" class="docs"></ul>
-  </section>
-  <section id="interessen" class="reveal">
-    <h2>Abseits vom Studium</h2>
-    <div id="hobbies" class="grid two"></div>
-  </section>
-  <section id="kontakt" class="reveal">
-    <h2>Kontakt</h2>
-    <p>Du erreichst mich am schnellsten per E-Mail.</p>
-    <p id="contactButtons"></p>
+  <section id="hobbys" class="reveal">
+    <h2>Abseits von Studium und Werkstatt</h2>
+    <div id="hobbies" class="grid small"></div>
   </section>
 </main>
 
-<footer>
-  <p id="footText"></p>
-</footer>
+<footer><div class="foot"><span class="social" id="social"></span><span id="footText"></span></div></footer>
 <div id="lightbox" hidden>
   <button class="lb-close" aria-label="Schließen">&times;</button>
   <button class="lb-prev" aria-label="Zurück">&#8249;</button>
