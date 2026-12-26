@@ -1,50 +1,71 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="de" data-theme="light">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Projekt</title>
-<meta name="description" content="Portfolio von Julian Haberecht: Projekte und Wettbewerbe aus Konstruktion, Elektronik und Selbsthosting.">
-<meta name="robots" content="noindex, nofollow">
-<link rel="icon" href="bilder/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/style.css">
-<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projekt – Julian Haberecht</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b6fa4'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='system-ui,sans-serif' font-size='16' font-weight='700' fill='%23fff'%3EJH%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body data-page="project">
-<div id="progress"></div>
-<nav class="top">
-  <a class="brand" href="index.html" id="brand">Portfolio</a>
-  <div class="links">
-    <a href="index.html#wettbewerbe">Wettbewerbe</a>
-    <a href="index.html#projekte">Projekte</a>
-    <a href="index.html#auszeichnungen" id="navCert">Auszeichnungen</a>
-    <button id="themeBtn" aria-label="Hell/Dunkel umschalten" title="Hell/Dunkel"></button>
+  <div id="progress" aria-hidden="true"></div>
+
+  <nav class="top" aria-label="Hauptnavigation">
+    <a class="brand" id="brand" href="index.html">Julian Haberecht</a>
+    <div class="links" id="navLinks">
+      <a href="index.html#wettbewerbe">Wettbewerbe</a>
+      <a href="index.html#projekte">Projekte</a>
+      <a href="index.html#auszeichnungen" id="navAwards">Auszeichnungen</a>
+      <span id="navCustom" style="display:contents"></span>
+      <a href="index.html#kontakt" id="navContact">Kontakt</a>
+      <button id="themeBtn" type="button" aria-label="Farbschema wechseln" title="Hell / Dunkel">&#9790;</button>
+    </div>
+  </nav>
+
+  <main id="projectPage">
+    <a class="back-link" href="index.html">&larr; Zur Übersicht</a>
+
+    <header class="project-head">
+      <p class="eyebrow" id="pType"></p>
+      <h1 id="pTitle"></h1>
+      <p class="lead" id="pShort"></p>
+      <div class="facts" id="pFacts"></div>
+      <div class="tags" id="pTags"></div>
+    </header>
+
+    <div id="pGallery"></div>
+    <div id="pSections"></div>
+
+    <section id="pLinksSec" hidden>
+      <h2>Berichte &amp; Quellen</h2>
+      <ul class="list" id="pLinks"></ul>
+    </section>
+
+    <nav class="pager" id="pPager" aria-label="Weitere Projekte"></nav>
+  </main>
+
+  <div id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Bildansicht">
+    <button class="lb-close" type="button" aria-label="Schließen">&times;</button>
+    <button class="lb-prev" type="button" aria-label="Vorheriges Bild">&#8249;</button>
+    <figure>
+      <img src="" alt="">
+      <figcaption></figcaption>
+    </figure>
+    <button class="lb-next" type="button" aria-label="Nächstes Bild">&#8250;</button>
   </div>
-</nav>
-<noscript><p class="noscript">Diese Seite benötigt JavaScript, um ihre Inhalte anzuzeigen.</p></noscript>
 
-<main id="projectPage" class="reveal visible">
-  <p><a href="index.html#projekte">&larr; Zur Übersicht</a></p>
-  <p class="eyebrow" id="pType"></p>
-  <h1 id="pTitle"></h1>
-  <p class="lead" id="pShort"></p>
-  <div id="pFacts" class="facts"></div>
-  <div id="pTags" class="tags"></div>
-  <div id="pSlider"></div>
-  <div id="pSections"></div>
-  <section id="pDocsSec"><h2>Unterlagen</h2><ul id="pDocs" class="list"></ul><div id="pPdfView"></div></section>
-  <nav class="pager" id="pPager"></nav>
-</main>
+  <footer>
+    <div class="foot">
+      <div class="social" id="social"></div>
+      <div id="footText"></div>
+    </div>
+  </footer>
 
-<footer><div class="foot"><span class="social" id="social"></span><span id="footText"></span></div></footer>
-<div id="lightbox" hidden>
-  <button class="lb-close" aria-label="Schließen">&times;</button>
-  <button class="lb-prev" aria-label="Zurück">&#8249;</button>
-  <figure><img alt=""><figcaption></figcaption></figure>
-  <button class="lb-next" aria-label="Weiter">&#8250;</button>
-</div>
-<button id="toTop" aria-label="Nach oben" hidden>&#8593;</button>
-<script src="js/data.js"></script>
-<script src="js/main.js"></script>
+  <button id="toTop" type="button" hidden aria-label="Nach oben" title="Nach oben">&uarr;</button>
+
+  <script src="data.js"></script>
+  <script src="illustrations.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>

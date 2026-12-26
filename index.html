@@ -1,72 +1,99 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="de" data-theme="light">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Portfolio</title>
-<meta name="description" content="Portfolio von Julian Haberecht: Projekte und Wettbewerbe aus Konstruktion, Elektronik und Selbsthosting.">
-<meta name="robots" content="noindex, nofollow">
-<link rel="icon" href="bilder/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/style.css">
-<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Julian Haberecht – Portfolio</title>
+  <meta name="description" content="Persönliches Maschinenbau- und Projektportfolio von Julian Haberecht (RWTH Aachen).">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b6fa4'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='system-ui,sans-serif' font-size='16' font-weight='700' fill='%23fff'%3EJH%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body data-page="home">
-<div id="progress"></div>
-<nav class="top">
-  <a class="brand" href="index.html" id="brand">Portfolio</a>
-  <div class="links">
-    <a href="index.html#wettbewerbe">Wettbewerbe</a>
-    <a href="index.html#projekte">Projekte</a>
-    <a href="index.html#auszeichnungen" id="navCert">Auszeichnungen</a>
-    <button id="themeBtn" aria-label="Hell/Dunkel umschalten" title="Hell/Dunkel"></button>
-  </div>
-</nav>
-<noscript><p class="noscript">Diese Seite benötigt JavaScript, um ihre Inhalte anzuzeigen.</p></noscript>
+  <div id="progress" aria-hidden="true"></div>
 
-<header id="start" class="hero">
-  <div class="hero-text">
-    <p class="eyebrow" id="heroEyebrow"></p>
-    <h1 id="heroName"></h1>
-    <p class="lead" id="heroTagline"></p>
-    <p class="typed">Gerade beschäftigt mich: <span id="typed"></span><span class="cursor">|</span></p>
-    <p><a class="button" href="#projekte">Projekte ansehen</a><a class="button ghost" href="#auszeichnungen">Auszeichnungen</a></p>
-  </div>
-  <div class="hero-photo"><img id="portrait" src="bilder/portrait.jpg" alt="Portrait" onerror="this.onerror=null;this.src='bilder/portrait.svg'"></div>
-</header>
-<main>
-  <section id="wettbewerbe" class="reveal">
-    <h2>Wettbewerbe</h2>
-    <p class="intro" id="compIntro"></p>
-    <div id="compGrid" class="grid"></div>
-  </section>
-  <section id="projekte" class="reveal">
-    <h2>Eigene Projekte</h2>
-    <p class="intro" id="projIntro"></p>
-    <div id="projectGrid" class="grid"></div>
-  </section>
-  <section id="schwerpunkte" class="reveal">
-    <h2>Woran ich gern arbeite</h2>
-    <div id="focus" class="grid small"></div>
-  </section>
-  <section id="auszeichnungen" class="reveal">
-    <h2>Auszeichnungen &amp; Nachweise</h2>
-    <ul id="certs" class="list"></ul>
-  </section>
-  <section id="hobbys" class="reveal">
-    <h2>Abseits von Studium und Werkstatt</h2>
-    <div id="hobbies" class="grid small"></div>
-  </section>
-</main>
+  <nav class="top" aria-label="Hauptnavigation">
+    <a class="brand" id="brand" href="index.html">Julian Haberecht</a>
+    <div class="links" id="navLinks">
+      <a href="#wettbewerbe">Wettbewerbe</a>
+      <a href="#projekte">Projekte</a>
+      <a href="#auszeichnungen" id="navAwards">Auszeichnungen</a>
+      <span id="navCustom" style="display:contents"></span>
+      <a href="#kontakt" id="navContact">Kontakt</a>
+      <button id="themeBtn" type="button" aria-label="Farbschema wechseln" title="Hell / Dunkel">&#9790;</button>
+    </div>
+  </nav>
 
-<footer><div class="foot"><span class="social" id="social"></span><span id="footText"></span></div></footer>
-<div id="lightbox" hidden>
-  <button class="lb-close" aria-label="Schließen">&times;</button>
-  <button class="lb-prev" aria-label="Zurück">&#8249;</button>
-  <figure><img alt=""><figcaption></figcaption></figure>
-  <button class="lb-next" aria-label="Weiter">&#8250;</button>
-</div>
-<button id="toTop" aria-label="Nach oben" hidden>&#8593;</button>
-<script src="js/data.js"></script>
-<script src="js/main.js"></script>
+  <header class="hero" id="start">
+    <div class="hero-text">
+      <p class="eyebrow" id="heroEyebrow"></p>
+      <h1 id="heroName"></h1>
+      <p class="lead" id="heroIntro"></p>
+      <p class="typed-line" aria-live="off">
+        <span class="typed-prefix" id="typedPrefix"></span><span id="typed"></span><span class="cursor" aria-hidden="true">|</span>
+      </p>
+      <div class="hero-actions">
+        <a class="button" href="#wettbewerbe">Projekte ansehen</a>
+        <a class="button ghost" href="#auszeichnungen">Auszeichnungen</a>
+      </div>
+    </div>
+    <div class="hero-art" id="heroArt"></div>
+  </header>
+
+  <main>
+    <section id="wettbewerbe" class="reveal">
+      <h2>Wettbewerbe</h2>
+      <p class="intro" id="compIntro"></p>
+      <div class="grid" id="compGrid"></div>
+    </section>
+
+    <section id="projekte" class="reveal">
+      <h2>Eigene Projekte</h2>
+      <p class="intro" id="projIntro"></p>
+      <div class="grid" id="projGrid"></div>
+    </section>
+
+    <section id="auszeichnungen" class="reveal">
+      <h2>Auszeichnungen &amp; Nachweise</h2>
+      <p class="intro" id="awardsIntro"></p>
+      <ul class="list" id="awardsList"></ul>
+    </section>
+
+    <div id="customSections"></div>
+
+    <section id="kontakt" class="reveal">
+      <div class="contact-box" id="contactBox">
+        <div>
+          <h2 id="contactTitle">Kontakt</h2>
+          <p class="intro" id="contactText"></p>
+          <div class="hero-actions" id="contactLinks"></div>
+        </div>
+        <form class="contact-form" id="contactForm" hidden>
+          <input type="hidden" name="access_key" id="formAccessKey" value="">
+          <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+          <label>Name<input type="text" name="name" required autocomplete="name"></label>
+          <label>E-Mail (für Rückantwort)<input type="email" name="email" required autocomplete="email"></label>
+          <label>Nachricht<textarea name="message" rows="4" required></textarea></label>
+          <div>
+            <button class="button" type="submit" id="formSubmit">Nachricht senden</button>
+          </div>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="foot">
+      <div class="social" id="social"></div>
+      <div id="footText"></div>
+    </div>
+  </footer>
+
+  <button id="toTop" type="button" hidden aria-label="Nach oben" title="Nach oben">&uarr;</button>
+
+  <script src="data.js"></script>
+  <script src="illustrations.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>
