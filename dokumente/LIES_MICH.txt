@@ -1,1 +1,0 @@
-Hier liegen optionale Zertifikate (PDF). Eintrag in js/data.js unter CERTS.
